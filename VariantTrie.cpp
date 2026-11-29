@@ -23,7 +23,7 @@ void VariantTrie::insertVariant(const string& code, const string& name)
 
     string upperCode = code;
 
-    for (int i = 0; i < upperCode.length(); i++){
+    for (int i = 0; i < (int)upperCode.length(); i++){
         upperCode[i] = toupper(upperCode[i]);
 
         if (getIndex(upperCode[i]) == -1)
@@ -35,7 +35,7 @@ void VariantTrie::insertVariant(const string& code, const string& name)
 
     TrieNode* curr = root;
 
-    for (int i = 0; i < upperCode.length(); i++){
+    for (int i = 0; i < (int)upperCode.length(); i++){
         int index = getIndex(upperCode[i]);
 
         if (curr->children[index] == nullptr){
@@ -80,7 +80,7 @@ VariantResultNode* VariantTrie::searchPrefix(const string& prefix)
 
     TrieNode* curr = root;
 
-    for (int i = 0; i < prefix.length(); i++)
+    for (int i = 0; i < (int)prefix.length(); i++)
     {
         char ch = toupper(prefix[i]);
         int index = getIndex(ch);

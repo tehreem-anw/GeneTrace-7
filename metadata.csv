@@ -1,1 +1,8 @@
-
+SampleID,City,Date,Hospital
+SMP-103,Hyderabad,2026-11-03,Hospital_C
+SMP-101,Karachi,2026-11-01,Hospital_A
+SMP-104,Lahore,2026-11-04,Hospital_D
+SMP-102,Islamabad,2026-11-02,Hospital_B
+SMP-105,Multan,2026-11-05,Hospital_E
+SMP-106,Peshawar,2026-11-06,Hospital_F
+SMP-107,Quetta,2026-11-07,Hospital_G
